@@ -1,0 +1,65 @@
+/* Takeed Payment Monitor admin. Logical properties only, so the page mirrors in right-to-left languages. */
+.takpm-wrap .takpm-status {
+	background: #fff;
+	border: 1px solid #c3c4c7;
+	border-inline-start: 4px solid #2271b1;
+	padding: 4px 16px 12px;
+	margin-block: 16px;
+	max-inline-size: 760px;
+}
+.takpm-wrap .takpm-status dl {
+	display: grid;
+	grid-template-columns: max-content 1fr;
+	gap: 6px 16px;
+	margin: 8px 0 12px;
+}
+.takpm-wrap .takpm-status dt {
+	font-weight: 600;
+}
+.takpm-wrap .takpm-status dd {
+	margin: 0;
+}
+.takpm-wrap .takpm-risk {
+	font-weight: 600;
+	color: #b32d2e;
+}
+.takpm-wrap .takpm-filters {
+	margin-block: 12px;
+}
+.takpm-wrap .takpm-filters select {
+	margin-inline-end: 8px;
+}
+.takpm-wrap .takpm-table {
+	margin-block-start: 8px;
+}
+.takpm-wrap .takpm-table th,
+.takpm-wrap .takpm-table td {
+	text-align: start;
+	vertical-align: top;
+}
+.takpm-wrap .takpm-table .takpm-amount {
+	white-space: nowrap;
+	font-weight: 600;
+	font-variant-numeric: tabular-nums;
+}
+.takpm-wrap .takpm-actions {
+	white-space: nowrap;
+}
+.takpm-wrap .takpm-inline {
+	display: inline-block;
+	margin: 0 0 4px;
+}
+.takpm-wrap .takpm-state-resolved,
+.takpm-wrap .takpm-state-dismissed {
+	opacity: 0.7;
+}
+.takpm-wrap .takpm-checks {
+	margin-inline-start: 1em;
+}
+.takpm-wrap input[type="email"] {
+	text-align: start; /* The field has dir="ltr": an address is read left to right, also in an RTL admin. */
+}
+.takpm-wrap .takpm-empty {
+	margin-block: 24px;
+	font-size: 14px;
+}
